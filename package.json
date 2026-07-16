@@ -1,0 +1,31 @@
+{
+  "name": "slashz-spin-player",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ignore-pattern .next --ignore-pattern .vinext --ignore-pattern dist --ignore-pattern mini-tool-dist",
+    "typecheck": "tsc --noEmit",
+    "build:mini-tool": "node scripts/package-mini-tool.mjs"
+  },
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "^0.185.1",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "typescript": "5.9.3",
+    "vite": "8.0.13"
+  },
+  "type": "module"
+}
